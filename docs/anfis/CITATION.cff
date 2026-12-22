@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Comparison of the Effects of Different Dimensional Reduction Algorithms on the Training Performance of Anfis (Adaptive Neuro-Fuzzy Inference System) Model
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/anfis/
+preferred-citation:
+  type: article
+  title: Comparison of the Effects of Different Dimensional Reduction Algorithms on the Training Performance of Anfis (Adaptive Neuro-Fuzzy Inference System) Model
+  authors:
+  - given-names: Ahmet Gürkan
+    family-names: Yüksek
+  - given-names: Halil
+    family-names: Arslan
+  - given-names: Oğuz
+    family-names: Kaynar
+  - given-names: Emre
+    family-names: Delibaş
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2017
+  url: https://doi.org/10.17776/csj.347653
+  journal: Cumhuriyet Science Journal
+  start: 716
+  end: 730
+  doi: 10.17776/csj.347653
+  volume: '38'
+  issue: '4'

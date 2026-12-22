@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: 'Bibliographic record for Big Data-Driven Guest Experience Analysis: eDataLabHQ Case Study'
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/guest-experience/
+preferred-citation:
+  type: conference-paper
+  title: 'Big Data-Driven Guest Experience Analysis: eDataLabHQ Case Study'
+  authors:
+  - given-names: Gaye
+    family-names: Deniz
+  - given-names: Murat
+    family-names: Toker
+  - given-names: Aybüke
+    family-names: Özsoy
+  - given-names: İlker
+    family-names: Öztürk
+  - given-names: Neşe
+    family-names: Yılmaz
+  - given-names: İrem
+    family-names: Yıldırım
+  - given-names: Şule
+    family-names: Ardıç Yetiş
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2024
+  url: https://openalex.org/W7240801939
+  collection-title: The Conference on Managing Tourism Across Continents
+  notes: Conference abstract
+  start: 224
+  end: 227

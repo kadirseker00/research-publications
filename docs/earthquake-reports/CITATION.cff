@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: earthquakeTwitter — case study materials
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/earthquakeTwitter/
+preferred-citation:
+  type: article
+  title: 'Verifying reports of collapsed buildings from twitter aftermaths of earthquakes: A case study from Turkey'
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2023
+  url: https://doi.org/10.56130/tucbis.1316898
+  journal: Türkiye Coğrafi Bilgi Sistemleri Dergisi
+  start: 77
+  end: 84
+  doi: 10.56130/tucbis.1316898
+  volume: '5'
+  issue: '2'
+keywords:
+- earthquake
+- crisis-informatics
+- geospatial-analysis
+- twitter
+- address-verification
+repository: https://github.com/kadirseker00/earthquakeTwitter

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Lityum İyon Pilerde Deşarj Seviyesine Bağlı Olarak Yüzey Sıcaklık Tahmininin Yapılması
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/battery-temperature/
+preferred-citation:
+  type: conference-paper
+  title: Lityum İyon Pilerde Deşarj Seviyesine Bağlı Olarak Yüzey Sıcaklık Tahmininin Yapılması
+  authors:
+  - given-names: Ahmet
+    family-names: Güvendi
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Emre
+    family-names: Biçer
+  year: 2024
+  url: https://openalex.org/W7240697387
+  collection-title: 5th International Mediterranean Congress
+  notes: Conference abstract
+  start: 1387
+  end: 1388

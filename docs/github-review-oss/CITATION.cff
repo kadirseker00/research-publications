@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: 'Bibliographic record for Open Source Software Development Challenges: A Systematic Literature Review on GitHub'
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/github-review-oss/
+preferred-citation:
+  type: generic
+  title: 'Open Source Software Development Challenges: A Systematic Literature Review on GitHub'
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Banu
+    family-names: Diri
+  - given-names: Halil
+    family-names: Arslan
+  - given-names: Mehmet Fatih
+    family-names: Amasyalı
+  year: 2021
+  url: https://doi.org/10.4018/978-1-7998-9158-1.ch003
+  collection-title: Research Anthology on Usage and Development of Open Source Software
+  notes: Book chapter
+  start: 33
+  end: 62
+  doi: 10.4018/978-1-7998-9158-1.ch003

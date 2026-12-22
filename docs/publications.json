@@ -1,0 +1,1097 @@
+[
+  {
+    "slug": "ecg-arrhythmia",
+    "kind": "Journal article",
+    "year": 2026,
+    "authors": [
+      "Ömer Yıldız",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Biomedical Signal Processing and Control",
+    "pages": "",
+    "url": "https://doi.org/10.1016/j.bspc.2026.110897",
+    "doi": "10.1016/j.bspc.2026.110897",
+    "volume": "126",
+    "issue": "",
+    "title": "A deep learning approach using transfer learning on ECG images validated with real-world clinical data for arrhythmia detection",
+    "publisher": "",
+    "number": "110897",
+    "repo": ""
+  },
+  {
+    "slug": "multilingual-absa",
+    "kind": "Journal article",
+    "year": 2026,
+    "authors": [
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Expert Systems",
+    "pages": "",
+    "url": "https://doi.org/10.1111/exsy.70300",
+    "doi": "10.1111/exsy.70300",
+    "volume": "43",
+    "issue": "7",
+    "title": "From Language Identification to Topic Modelling: A Fully Integrated Pipeline for Multilingual Aspect‐Based Sentiment Analysis and Component‐Level Insights",
+    "publisher": "",
+    "number": "e70300",
+    "repo": "sentiPipe"
+  },
+  {
+    "slug": "sms-spam",
+    "kind": "Journal article",
+    "year": 2026,
+    "authors": [
+      "Tuğçe Şenol",
+      "Hidayet Takcı",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Journal of Engineering Research",
+    "pages": "2941-2952",
+    "url": "https://doi.org/10.1016/j.jer.2026.05.020",
+    "doi": "10.1016/j.jer.2026.05.020",
+    "volume": "14",
+    "issue": "3",
+    "title": "SMS spam detection via a systematic machine learning pipeline: Feature engineering, hyperparameter optimizing, scaling, and ensemble learning",
+    "publisher": "",
+    "number": "",
+    "repo": "sms_spam"
+  },
+  {
+    "slug": "chatbot-service",
+    "kind": "Journal article",
+    "year": 2026,
+    "authors": [
+      "Gaye Deniz",
+      "Şule Ardıç Yetiş",
+      "Neşe Yılmaz",
+      "Aybüke Özsoy Eraslan",
+      "İrem Yıldırım",
+      "İlker Öztürk",
+      "Abdulkadir Şeker",
+      "Murat Toker"
+    ],
+    "venue": "Journal of Tourism & Gastronomy Studies",
+    "pages": "1809-1834",
+    "url": "https://doi.org/10.63556/jotags.2026.1863",
+    "doi": "10.63556/jotags.2026.1863",
+    "volume": "14",
+    "issue": "2",
+    "title": "Yapay Zekâ Tabanlı Sohbet Robotlarında Hizmet Kalitesi, Memnuniyet ve İtibar İlişkisi (The Relationship Between Service Quality, Satisfaction, and Reputation in AI-Based Chatbots)",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "financial-development",
+    "kind": "Conference paper",
+    "year": 2026,
+    "authors": [
+      "Yusuf Kahreman",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "18th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences",
+    "pages": "382-391",
+    "url": "https://openalex.org/W7240807392",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "THE IMPACT OF THE 2008 GLOBAL FINANCIAL CRISIS ON TURKİYE’S FINANCIAL DEVELOPMENT: A MACHINE LEARNING-BASED SCENARIO ANALYSIS",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "policy-uncertainty",
+    "kind": "Conference paper",
+    "year": 2026,
+    "authors": [
+      "Yusuf Kahreman",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "18th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences",
+    "pages": "",
+    "url": "https://openalex.org/W7240753182",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "THE IMPACT OF THE RUSSIA-UKRAINE WAR ON ECONOMIC POLICY UNCERTAINTY IN SELECTED EUROPEAN COUNTRIES AND TURKEY: A COMPARATIVE EMPIRICAL AND MACHINE LEARNING ANALYSIS",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "llm-engineering",
+    "kind": "Book chapter",
+    "year": 2026,
+    "authors": [
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Advanced AI Architectures for Engineering Innovation",
+    "pages": "165-184",
+    "url": "https://zenodo.org/records/21453433",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Large Language Models in Engineering Workflows",
+    "publisher": "Livre de Lyon",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "generative-ai-csharp",
+    "kind": "Journal article",
+    "year": 2025,
+    "authors": [
+      "Halil Kaynarpınar",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "MANAS Journal of Engineering",
+    "pages": "125-142",
+    "url": "https://doi.org/10.51354/mjen.1784716",
+    "doi": "10.51354/mjen.1784716",
+    "volume": "13",
+    "issue": "2",
+    "title": "The Performance and Reliability of Generative AI Models in Software Development: A C# Based Analysis",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "turkish-rag",
+    "kind": "Conference paper",
+    "year": 2025,
+    "authors": [
+      "Ali Pekin",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "4th International Cumhuriyet Artificial Intelligence Applications Conference",
+    "pages": "99-102",
+    "url": "https://caiac.cumhuriyet.edu.tr/2025/CAIAC2025_ProceedingsBook.pdf",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Application of Retrieval-Augmented Generation (RAG) Approach for Turkish Open-Field Question-Answering System",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "oss-security",
+    "kind": "Conference paper",
+    "year": 2025,
+    "authors": [
+      "Mehmet Narman",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "13th International Conference on Scientific Research",
+    "pages": "542-549",
+    "url": "https://openalex.org/W7240799979",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Conducting Comprehensive Security Analyses Of Open Source Software Projects Against Cyber Threats",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "github-actions",
+    "kind": "Conference paper",
+    "year": 2025,
+    "authors": [
+      "Elif Tufan",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "7th Istanbul International Contemporary Scientific Research Congress",
+    "pages": "458-463",
+    "url": "https://openalex.org/W7240764985",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Contributor Success And Failure Analysis On Github Actions Data",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "ai-algorithms",
+    "kind": "Conference paper",
+    "year": 2025,
+    "authors": [
+      "Halil Kaynarpınar",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "4th Sivas International Conference on Scientific and Innovation Research",
+    "pages": "972-982",
+    "url": "https://avesis.cumhuriyet.edu.tr/aseker/yayinlar",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Evaluating the Effectiveness of Generative AI Models in Solving Fundamental Algorithmic Challenges",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "language-models",
+    "kind": "Book chapter",
+    "year": 2025,
+    "authors": [
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Yapay Zeka ve Büyük Veri Kitap Serisi – 6",
+    "pages": "455-476",
+    "url": "https://openalex.org/W7240866830",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Doğal ve Büyük Dil Model Uygulamaları ve Örnekleri",
+    "publisher": "Nobel Yayınevi",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "nlp-ai",
+    "kind": "Book chapter",
+    "year": 2025,
+    "authors": [
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Artificial Intelligence: Foundations, Applications and Future Directions",
+    "pages": "137-150",
+    "url": "https://openalex.org/W7240679381",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Natural Language Processing In The Age Of Artificial Intelligence: Technical Advances, Opportunities And Challenges",
+    "publisher": "Livre de Lyon",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "generative-ai-engineering",
+    "kind": "Edited volume",
+    "year": 2025,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Ahmet Gürkan Yüksek"
+    ],
+    "venue": "Livre de Lyon",
+    "pages": "",
+    "url": "https://doi.org/10.5281/zenodo.17449635",
+    "doi": "10.5281/zenodo.17449635",
+    "volume": "",
+    "issue": "",
+    "title": "Artificial Intelligence: Future Frontiers of Generative AI in Engineering",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "caiac-2025",
+    "kind": "Edited volume",
+    "year": 2025,
+    "authors": [
+      "Emre Delibaş",
+      "Abdulkadir Şeker",
+      "Hakan Kekül"
+    ],
+    "venue": "Sivas Cumhuriyet University",
+    "pages": "",
+    "url": "https://caiac.cumhuriyet.edu.tr/2025/CAIAC2025_ProceedingsBook.pdf",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "The Proceedings of the International Cumhuriyet Artificial Intelligence Applications Conference 2025",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "transformer",
+    "kind": "Journal article",
+    "year": 2024,
+    "authors": [
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Yeni Türkiye",
+    "pages": "",
+    "url": "https://openalex.org/W7240918778",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Metin İşlemede Modern Yaklaşımlar: Transformer ve Ötesi",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "human-development",
+    "kind": "Journal article",
+    "year": 2024,
+    "authors": [
+      "Yusuf Kahreman",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Sivas Cumhuriyet Üniversitesi Mühendislik Fakültesi Dergisi",
+    "pages": "176-184",
+    "url": "https://doi.org/10.66248/cumfad.1590756",
+    "doi": "10.66248/cumfad.1590756",
+    "volume": "2",
+    "issue": "2",
+    "title": "The Effect of the Coronavirus Pandemic on the Human Development Index of EU Countries: An Analysis Using Machine Learning Methods",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "ecg-transfer",
+    "kind": "Conference paper",
+    "year": 2024,
+    "authors": [
+      "Ömer Yıldız",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Ankara International Congress on Scientific Research X",
+    "pages": "270-277",
+    "url": "https://avesis.cumhuriyet.edu.tr/aseker/yayinlar",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Arrhythmia Detection Using Transfer Learning on ECG Images",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "ai-decision-making",
+    "kind": "Book chapter",
+    "year": 2024,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Yusuf Kahreman"
+    ],
+    "venue": "Yapay Zeka: İşsizlik ve İstihdam Etkisi",
+    "pages": "91-110",
+    "url": "https://openalex.org/W7240649933",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "GELENEKSEL ÇKKV YÖNTEMLERİNE ALTERNATİF YAPAY ZEKÂ TABANLI YAKLAŞIM: EKONOMİK PERFORMANS ÖRNEĞİ",
+    "publisher": "Gazi Kitapevi",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "economic-performance",
+    "kind": "Conference abstract",
+    "year": 2024,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Yusuf Kahreman"
+    ],
+    "venue": "1st International WriteTec Congress of Social Sciences and Health Sciences in the Age of Artificial Intelligence",
+    "pages": "59",
+    "url": "https://openalex.org/W7240818293",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "ARTIFICIAL INTELLIGENCE IN MULTI-CRITERIA DECISION MAKING: A NOVEL APPROACH TO ECONOMIC PERFORMANCE EVALUATION",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "guest-experience",
+    "kind": "Conference abstract",
+    "year": 2024,
+    "authors": [
+      "Gaye Deniz",
+      "Murat Toker",
+      "Aybüke Özsoy",
+      "İlker Öztürk",
+      "Neşe Yılmaz",
+      "İrem Yıldırım",
+      "Şule Ardıç Yetiş",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "The Conference on Managing Tourism Across Continents",
+    "pages": "224-227",
+    "url": "https://openalex.org/W7240801939",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Big Data-Driven Guest Experience Analysis: eDataLabHQ Case Study",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "cappadocia",
+    "kind": "Conference abstract",
+    "year": 2024,
+    "authors": [
+      "Gaye Deniz",
+      "Murat Toker",
+      "Aybüke Özsoy",
+      "İlker Öztürk",
+      "Neşe Yılmaz",
+      "İrem Yıldırım",
+      "Şule Ardıç Yetiş",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "The Conference on Managing Tourism Across Continents",
+    "pages": "228-231",
+    "url": "https://openalex.org/W7240820892",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Evaluation of Cappadocia Region in Terms of Big Data Based Revenue Management",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "battery-temperature",
+    "kind": "Conference abstract",
+    "year": 2024,
+    "authors": [
+      "Ahmet Güvendi",
+      "Abdulkadir Şeker",
+      "Emre Biçer"
+    ],
+    "venue": "5th International Mediterranean Congress",
+    "pages": "1387-1388",
+    "url": "https://openalex.org/W7240697387",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Lityum İyon Pilerde Deşarj Seviyesine Bağlı Olarak Yüzey Sıcaklık Tahmininin Yapılması",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "simulated-hdi",
+    "kind": "Conference abstract",
+    "year": 2024,
+    "authors": [
+      "Yusuf Kahreman",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "3rd International Cumhuriyet Artificial Intelligence Applications Conference",
+    "pages": "23",
+    "url": "https://caiac.cumhuriyet.edu.tr/2024/proceedingsbook2024.pdf",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "The Comparison of Original HDI and Simulated HDI of EU Countries: Measuring the Impact of COVID 19",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "caiac-2024",
+    "kind": "Edited volume",
+    "year": 2024,
+    "authors": [
+      "Serkan Akkoyun",
+      "Emre Delibaş",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Sivas Cumhuriyet University",
+    "pages": "",
+    "url": "https://caiac.cumhuriyet.edu.tr/2024/proceedingsbook2024.pdf",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "CAIAC’24 – 3rd International Cumhuriyet Artificial Intelligence Applications Conference: Abstract Book",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "custom-ner",
+    "kind": "Journal article",
+    "year": 2023,
+    "authors": [
+      "Hakan Kekül",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Sivas Cumhuriyet Üniversitesi Mühendislik Fakültesi Dergisi",
+    "pages": "75-81",
+    "url": "https://dergipark.org.tr/en/pub/cumfad/article/1395512",
+    "doi": "",
+    "volume": "1",
+    "issue": "2",
+    "title": "A Systematic Literature Review on Custom NER with Evidence-Based Software Engineering",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "release-bert",
+    "kind": "Journal article",
+    "year": 2023,
+    "authors": [
+      "Abdulkadir Şeker"
+    ],
+    "venue": "DÜMF Mühendislik Dergisi",
+    "pages": "629-638",
+    "url": "https://doi.org/10.24012/dumf.1345893",
+    "doi": "10.24012/dumf.1345893",
+    "volume": "14",
+    "issue": "4",
+    "title": "Classifying Release Notes Explanations using BERT: An Initial Step to Automatic Versioning in Distributed Software Development",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "photonuclear",
+    "kind": "Journal article",
+    "year": 2023,
+    "authors": [
+      "Serkan Akkoyun",
+      "Hüseyin Kaya",
+      "Abdulkadir Şeker",
+      "Saliha Yeşilyurt"
+    ],
+    "venue": "Brazilian Journal of Physics",
+    "pages": "",
+    "url": "https://doi.org/10.1007/s13538-023-01304-x",
+    "doi": "10.1007/s13538-023-01304-x",
+    "volume": "53",
+    "issue": "4",
+    "title": "Determination of Photonuclear Reaction Cross-Sections on Stable P-shell Nuclei by Using Deep Neural Networks",
+    "publisher": "",
+    "number": "90",
+    "repo": ""
+  },
+  {
+    "slug": "earthquake-reports",
+    "kind": "Journal article",
+    "year": 2023,
+    "authors": [
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Türkiye Coğrafi Bilgi Sistemleri Dergisi",
+    "pages": "77-84",
+    "url": "https://doi.org/10.56130/tucbis.1316898",
+    "doi": "10.56130/tucbis.1316898",
+    "volume": "5",
+    "issue": "2",
+    "title": "Verifying reports of collapsed buildings from twitter aftermaths of earthquakes: A case study from Turkey",
+    "publisher": "",
+    "number": "",
+    "repo": "earthquakeTwitter"
+  },
+  {
+    "slug": "release-types",
+    "kind": "Book chapter",
+    "year": 2023,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Saliha Yeşilyurt",
+      "İsmail Can Ardahan",
+      "Berfin Çınar"
+    ],
+    "venue": "Smart Applications with Advanced Machine Learning and Human-Centred Problem Design",
+    "pages": "399-407",
+    "url": "https://doi.org/10.1007/978-3-031-09753-9_28",
+    "doi": "10.1007/978-3-031-09753-9_28",
+    "volume": "",
+    "issue": "",
+    "title": "Prediction of Development Types from Release Notes for Automatic Versioning of OSS Projects",
+    "publisher": "Springer International Publishing",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "github-review-agile",
+    "kind": "Book chapter",
+    "year": 2022,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Banu Diri",
+      "Halil Arslan",
+      "Mehmet Fatih Amasyalı"
+    ],
+    "venue": "Research Anthology on Agile Software, Software Development, and Testing",
+    "pages": "2134-2164",
+    "url": "https://doi.org/10.4018/978-1-6684-3702-5.ch102",
+    "doi": "10.4018/978-1-6684-3702-5.ch102",
+    "volume": "",
+    "issue": "",
+    "title": "Open Source Software Development Challenges: A Systematic Literature Review on GitHub",
+    "publisher": "IGI Global",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "security-scoring",
+    "kind": "Conference abstract",
+    "year": 2022,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Halil Arslan",
+      "Emre Delibaş",
+      "Hakan Kekül"
+    ],
+    "venue": "2nd International Conference on Cyber Security and Digital Forensics (ICONSEC)",
+    "pages": "4",
+    "url": "https://openalex.org/W7240831891",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Multi Purpose Security Analysis of Software Projects Against Cyber Threats and Development of Security Scoring Algorithms",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "caiac-2021",
+    "kind": "Edited volume",
+    "year": 2022,
+    "authors": [
+      "Ahmet Gürkan Yüksek",
+      "Serkan Akkoyun",
+      "Emre Delibaş",
+      "Abdulkadir Şeker",
+      "Saliha Yeşilyurt"
+    ],
+    "venue": "Sivas Cumhuriyet University",
+    "pages": "",
+    "url": "https://caiac.cumhuriyet.edu.tr/2021/proceedingsbook2021.pdf",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "The Proceedings of the International Cumhuriyet Artificial Intelligence Applications Conference 2021",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "caiac-2022",
+    "kind": "Edited volume",
+    "year": 2022,
+    "authors": [
+      "Serkan Akkoyun",
+      "Emre Delibaş",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Sivas Cumhuriyet University",
+    "pages": "",
+    "url": "https://caiac.cumhuriyet.edu.tr/2022/proceedingsbook2022.pdf",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "The Proceedings of the International Cumhuriyet Artificial Intelligence Applications Conference 2022",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "developer-metrics",
+    "kind": "Journal article",
+    "year": 2021,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Banu Diri",
+      "Halil Arslan"
+    ],
+    "venue": "Applied Sciences",
+    "pages": "",
+    "url": "https://doi.org/10.3390/app11030920",
+    "doi": "10.3390/app11030920",
+    "volume": "11",
+    "issue": "3",
+    "title": "New Developer Metrics for Open Source Software Development Challenges: An Empirical Study of Project Recommendation Systems",
+    "publisher": "",
+    "number": "920",
+    "repo": "githubProjectRecommender"
+  },
+  {
+    "slug": "github-review-oss",
+    "kind": "Book chapter",
+    "year": 2021,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Banu Diri",
+      "Halil Arslan",
+      "Mehmet Fatih Amasyalı"
+    ],
+    "venue": "Research Anthology on Usage and Development of Open Source Software",
+    "pages": "33-62",
+    "url": "https://doi.org/10.4018/978-1-7998-9158-1.ch003",
+    "doi": "10.4018/978-1-7998-9158-1.ch003",
+    "volume": "",
+    "issue": "",
+    "title": "Open Source Software Development Challenges: A Systematic Literature Review on GitHub",
+    "publisher": "IGI Global",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "dna-top-k",
+    "kind": "Journal article",
+    "year": 2020,
+    "authors": [
+      "Emre Delibaş",
+      "Ahmet Arslan",
+      "Abdulkadir Şeker",
+      "Banu Diri"
+    ],
+    "venue": "Journal of Molecular Graphics and Modelling",
+    "pages": "",
+    "url": "https://doi.org/10.1016/j.jmgm.2020.107693",
+    "doi": "10.1016/j.jmgm.2020.107693",
+    "volume": "100",
+    "issue": "",
+    "title": "A novel alignment-free DNA sequence similarity analysis approach based on top-k n-gram match-up",
+    "publisher": "",
+    "number": "107693",
+    "repo": ""
+  },
+  {
+    "slug": "github-review",
+    "kind": "Journal article",
+    "year": 2020,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Banu Diri",
+      "Halil Arslan",
+      "Mehmet Fatih Amasyalı"
+    ],
+    "venue": "International Journal of Open Source Software and Processes",
+    "pages": "1-26",
+    "url": "https://doi.org/10.4018/ijossp.2020100101",
+    "doi": "10.4018/ijossp.2020100101",
+    "volume": "11",
+    "issue": "4",
+    "title": "Open Source Software Development Challenges: A Systematic Literature Review on GitHub",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "gitdatascp",
+    "kind": "Journal article",
+    "year": 2020,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Banu Diri",
+      "Halil Arslan",
+      "Fatih Amasyalı"
+    ],
+    "venue": "Cumhuriyet Science Journal",
+    "pages": "720-724",
+    "url": "https://doi.org/10.17776/csj.728932",
+    "doi": "10.17776/csj.728932",
+    "volume": "41",
+    "issue": "3",
+    "title": "Summarising big data: public GitHub dataset for software engineering challenges",
+    "publisher": "",
+    "number": "",
+    "repo": "GitDataSCP"
+  },
+  {
+    "slug": "github-case",
+    "kind": "Conference paper",
+    "year": 2020,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Banu Diri",
+      "Halil Arslan"
+    ],
+    "venue": "2nd International Eurasian Conference on Science, Engineering and Technology",
+    "pages": "518-525",
+    "url": "https://openalex.org/W7240899674",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Açık Kaynak Dağıtık Kod Geliştirme Özelliklerinin GitHub’da Kullanımı: Bir Gerçek Dünya Örneği",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "event-detection",
+    "kind": "Conference paper",
+    "year": 2020,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Banu Diri",
+      "Mehmet Fatih Amasyalı",
+      "Göksel Biricik"
+    ],
+    "venue": "2nd International Eurasian Conference on Science, Engineering and Technology",
+    "pages": "540-545",
+    "url": "https://openalex.org/W7219308140",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Sosyal Ağ Akışlarında Anomali Olaylarının Tespiti için Kelime Frekansı Tabanlı Bir Yöntem",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "taxi-trajectories",
+    "kind": "Conference paper",
+    "year": 2018,
+    "authors": [
+      "Abdulkadir Şeker",
+      "M. Amaç Güvensan"
+    ],
+    "venue": "2018 26th Signal Processing and Communications Applications Conference (SIU)",
+    "pages": "1-4",
+    "url": "https://doi.org/10.1109/siu.2018.8404321",
+    "doi": "10.1109/siu.2018.8404321",
+    "volume": "",
+    "issue": "",
+    "title": "A new cloud service for interpreting taxi trajectories via crowdsensing approach",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "alexnet-transfer",
+    "kind": "Conference paper",
+    "year": 2018,
+    "authors": [
+      "Abdulkadir Şeker"
+    ],
+    "venue": "2018 International Conference on Artificial Intelligence and Data Processing (IDAP)",
+    "pages": "1-4",
+    "url": "https://doi.org/10.1109/idap.2018.8620888",
+    "doi": "10.1109/idap.2018.8620888",
+    "volume": "",
+    "issue": "",
+    "title": "Evaluation of Fabric Defect Detection Based on Transfer Learning with Pre-trained AlexNet",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "anfis",
+    "kind": "Journal article",
+    "year": 2017,
+    "authors": [
+      "Ahmet Gürkan Yüksek",
+      "Halil Arslan",
+      "Oğuz Kaynar",
+      "Emre Delibaş",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "Cumhuriyet Science Journal",
+    "pages": "716-730",
+    "url": "https://doi.org/10.17776/csj.347653",
+    "doi": "10.17776/csj.347653",
+    "volume": "38",
+    "issue": "4",
+    "title": "Comparison of the Effects of Different Dimensional Reduction Algorithms on the Training Performance of Anfis (Adaptive Neuro-Fuzzy Inference System) Model",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "deep-learning-review",
+    "kind": "Journal article",
+    "year": 2017,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Banu Diri",
+      "Hasan Hüseyin Balık"
+    ],
+    "venue": "Gazi Mühendislik Bilimleri Dergisi",
+    "pages": "47-64",
+    "url": "https://dergipark.org.tr/tr/pub/gmbd/article/372661",
+    "doi": "",
+    "volume": "3",
+    "issue": "3",
+    "title": "Derin öğrenme yöntemleri ve uygulamaları hakkında bir inceleme",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "fabric-autoencoder",
+    "kind": "Journal article",
+    "year": 2017,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Ahmet Gürkan Yüksek"
+    ],
+    "venue": "Cumhuriyet Science Journal",
+    "pages": "342-354",
+    "url": "https://doi.org/10.17776/cumuscij.300261",
+    "doi": "10.17776/cumuscij.300261",
+    "volume": "38",
+    "issue": "2",
+    "title": "Stacked Autoencoder Method for Fabric Defect Detection",
+    "publisher": "",
+    "number": "",
+    "repo": "fabricDefect"
+  },
+  {
+    "slug": "dna-compression",
+    "kind": "Conference paper",
+    "year": 2017,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Emre Delibaş",
+      "Banu Diri"
+    ],
+    "venue": "2017 25th Signal Processing and Communications Applications Conference (SIU)",
+    "pages": "1-4",
+    "url": "https://doi.org/10.1109/siu.2017.7960193",
+    "doi": "10.1109/siu.2017.7960193",
+    "volume": "",
+    "issue": "",
+    "title": "DNA sequence compression within traditional text compression algorithms",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "dna-feature-vector",
+    "kind": "Conference abstract",
+    "year": 2017,
+    "authors": [
+      "Emre Delibaş",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "2nd World Conference on Technology, Innovation and Entrepreneurship",
+    "pages": "46",
+    "url": "https://openalex.org/W7240812718",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "A New Feature Vector Model For Alignment-free Similarity Analysis of Dna Sequences",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "dna-ngram",
+    "kind": "Conference abstract",
+    "year": 2017,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Banu Diri",
+      "Emre Delibaş"
+    ],
+    "venue": "2nd World Conference on Technology, Innovation and Entrepreneurship",
+    "pages": "45",
+    "url": "https://openalex.org/W7239615722",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "An Alignment-Free DNA Sequence Comparison Method based on N-Grams",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "sports-visualization",
+    "kind": "Conference abstract",
+    "year": 2017,
+    "authors": [
+      "Halil Arslan",
+      "Abdulkadir Şeker",
+      "Emre Delibaş",
+      "Mücahit Fişne",
+      "Ahmet Gürkan Yüksek",
+      "Mehmet Gül"
+    ],
+    "venue": "International Educational Technology Symposium",
+    "pages": "66-67",
+    "url": "https://openalex.org/W7240785565",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Beden Eğitimi ve Spor Yüksekokulu Özel Yetenek Sınavı Verilerinin Veri Görselleştirme Yöntemiyle İncelenmesi: Cumhuriyet Üniversitesi Örneği",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "educational-data-mining",
+    "kind": "Conference paper",
+    "year": 2016,
+    "authors": [
+      "Hidayet Takcı",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "International Conference on Computer Science and Engineering",
+    "pages": "398-404",
+    "url": "https://openalex.org/W7240685912",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Educational Data Mining For Pre Detection Of Qualified Personnel",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "fabric-deep-learning",
+    "kind": "Conference paper",
+    "year": 2016,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Kadir Aşkın Peker",
+      "Ahmet Gürkan Yüksek",
+      "Emre Delibaş"
+    ],
+    "venue": "2016 24th Signal Processing and Communication Application Conference (SIU)",
+    "pages": "1437-1440",
+    "url": "https://doi.org/10.1109/siu.2016.7496020",
+    "doi": "10.1109/siu.2016.7496020",
+    "volume": "",
+    "issue": "",
+    "title": "Fabric defect detection using deep learning",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "semi-supervised",
+    "kind": "Conference paper",
+    "year": 2016,
+    "authors": [
+      "Abdulkadir Şeker",
+      "Mehmet Fatih Amasyalı"
+    ],
+    "venue": "International Conference on Computer Science and Engineering",
+    "pages": "393-401",
+    "url": "https://openalex.org/W7240593416",
+    "doi": "",
+    "volume": "",
+    "issue": "",
+    "title": "Semi supervised Learning Based on Ensemble Algorithm",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  },
+  {
+    "slug": "association-analysis",
+    "kind": "Conference paper",
+    "year": 2016,
+    "authors": [
+      "Emre Delibaş",
+      "Abdulkadir Şeker"
+    ],
+    "venue": "5th International Vocational Schools Symposium",
+    "pages": "1045-1050",
+    "url": "https://openalex.org/W7240616573",
+    "doi": "",
+    "volume": "2",
+    "issue": "",
+    "title": "Üniversite Öğrencilerinin Ders Başarıları Arasındaki İlişkilerin Birliktelik Analizi Kullanarak İncelenmesi",
+    "publisher": "",
+    "number": "",
+    "repo": ""
+  }
+]

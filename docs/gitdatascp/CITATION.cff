@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+type: software
+message: Please cite the published work in preferred-citation.
+title: GitDataSCP — research code
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/GitDataSCP/
+preferred-citation:
+  type: article
+  title: 'Summarising big data: public GitHub dataset for software engineering challenges'
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Banu
+    family-names: Diri
+  - given-names: Halil
+    family-names: Arslan
+  - given-names: Fatih
+    family-names: Amasyalı
+  year: 2020
+  url: https://doi.org/10.17776/csj.728932
+  journal: Cumhuriyet Science Journal
+  start: 720
+  end: 724
+  doi: 10.17776/csj.728932
+  volume: '41'
+  issue: '3'
+keywords:
+- ghtorrent
+- github-data
+- mongodb
+- software-engineering
+- mining-software-repositories
+repository-code: https://github.com/kadirseker00/GitDataSCP

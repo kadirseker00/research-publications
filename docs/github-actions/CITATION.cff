@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Contributor Success And Failure Analysis On Github Actions Data
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/github-actions/
+preferred-citation:
+  type: conference-paper
+  title: Contributor Success And Failure Analysis On Github Actions Data
+  authors:
+  - given-names: Elif
+    family-names: Tufan
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2025
+  url: https://openalex.org/W7240764985
+  collection-title: 7th Istanbul International Contemporary Scientific Research Congress
+  start: 458
+  end: 463

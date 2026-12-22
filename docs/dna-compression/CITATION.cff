@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for DNA sequence compression within traditional text compression algorithms
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/dna-compression/
+preferred-citation:
+  type: conference-paper
+  title: DNA sequence compression within traditional text compression algorithms
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Emre
+    family-names: Delibaş
+  - given-names: Banu
+    family-names: Diri
+  year: 2017
+  url: https://doi.org/10.1109/siu.2017.7960193
+  collection-title: 2017 25th Signal Processing and Communications Applications Conference (SIU)
+  start: 1
+  end: 4
+  doi: 10.1109/siu.2017.7960193

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Determination of Photonuclear Reaction Cross-Sections on Stable P-shell Nuclei by Using Deep Neural Networks
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/photonuclear/
+preferred-citation:
+  type: article
+  title: Determination of Photonuclear Reaction Cross-Sections on Stable P-shell Nuclei by Using Deep Neural Networks
+  authors:
+  - given-names: Serkan
+    family-names: Akkoyun
+  - given-names: Hüseyin
+    family-names: Kaya
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Saliha
+    family-names: Yeşilyurt
+  year: 2023
+  url: https://doi.org/10.1007/s13538-023-01304-x
+  journal: Brazilian Journal of Physics
+  start: '90'
+  doi: 10.1007/s13538-023-01304-x
+  volume: '53'
+  issue: '4'

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Prediction of Development Types from Release Notes for Automatic Versioning of OSS Projects
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/release-types/
+preferred-citation:
+  type: generic
+  title: Prediction of Development Types from Release Notes for Automatic Versioning of OSS Projects
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Saliha
+    family-names: Yeşilyurt
+  - given-names: İsmail
+    family-names: Can Ardahan
+  - given-names: Berfin
+    family-names: Çınar
+  year: 2023
+  url: https://doi.org/10.1007/978-3-031-09753-9_28
+  collection-title: Smart Applications with Advanced Machine Learning and Human-Centred Problem Design
+  notes: Book chapter
+  start: 399
+  end: 407
+  doi: 10.1007/978-3-031-09753-9_28

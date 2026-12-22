@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: 'Bibliographic record for SMS spam detection via a systematic machine learning pipeline: Feature engineering, hyperparameter optimizing, scaling, and ensemble learning'
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/sms-spam/
+preferred-citation:
+  type: article
+  title: 'SMS spam detection via a systematic machine learning pipeline: Feature engineering, hyperparameter optimizing, scaling, and ensemble learning'
+  authors:
+  - given-names: Tuğçe
+    family-names: Şenol
+  - given-names: Hidayet
+    family-names: Takcı
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2026
+  url: https://doi.org/10.1016/j.jer.2026.05.020
+  journal: Journal of Engineering Research
+  start: 2941
+  end: 2952
+  doi: 10.1016/j.jer.2026.05.020
+  volume: '14'
+  issue: '3'

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Evaluation of Fabric Defect Detection Based on Transfer Learning with Pre-trained AlexNet
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/alexnet-transfer/
+preferred-citation:
+  type: conference-paper
+  title: Evaluation of Fabric Defect Detection Based on Transfer Learning with Pre-trained AlexNet
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2018
+  url: https://doi.org/10.1109/idap.2018.8620888
+  collection-title: 2018 International Conference on Artificial Intelligence and Data Processing (IDAP)
+  start: 1
+  end: 4
+  doi: 10.1109/idap.2018.8620888

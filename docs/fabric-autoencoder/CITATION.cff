@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+type: software
+message: Please cite the published work in preferred-citation.
+title: fabricDefect — research code
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/fabricDefect/
+preferred-citation:
+  type: article
+  title: Stacked Autoencoder Method for Fabric Defect Detection
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Ahmet Gürkan
+    family-names: Yüksek
+  year: 2017
+  url: https://doi.org/10.17776/cumuscij.300261
+  journal: Cumhuriyet Science Journal
+  start: 342
+  end: 354
+  doi: 10.17776/cumuscij.300261
+  volume: '38'
+  issue: '2'
+keywords:
+- fabric-defect-detection
+- computer-vision
+- autoencoder
+- textile-inspection
+- matlab
+repository-code: https://github.com/kadirseker00/fabricDefect

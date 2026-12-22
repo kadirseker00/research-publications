@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Arrhythmia Detection Using Transfer Learning on ECG Images
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/ecg-transfer/
+preferred-citation:
+  type: conference-paper
+  title: Arrhythmia Detection Using Transfer Learning on ECG Images
+  authors:
+  - given-names: Ömer
+    family-names: Yıldız
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2024
+  url: https://avesis.cumhuriyet.edu.tr/aseker/yayinlar
+  collection-title: Ankara International Congress on Scientific Research X
+  start: 270
+  end: 277

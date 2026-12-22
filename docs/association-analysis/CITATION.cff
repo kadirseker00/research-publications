@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Üniversite Öğrencilerinin Ders Başarıları Arasındaki İlişkilerin Birliktelik Analizi Kullanarak İncelenmesi
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/association-analysis/
+preferred-citation:
+  type: conference-paper
+  title: Üniversite Öğrencilerinin Ders Başarıları Arasındaki İlişkilerin Birliktelik Analizi Kullanarak İncelenmesi
+  authors:
+  - given-names: Emre
+    family-names: Delibaş
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2016
+  url: https://openalex.org/W7240616573
+  collection-title: 5th International Vocational Schools Symposium
+  start: 1045
+  end: 1050
+  volume: '2'

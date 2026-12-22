@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Application of Retrieval-Augmented Generation (RAG) Approach for Turkish Open-Field Question-Answering System
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/turkish-rag/
+preferred-citation:
+  type: conference-paper
+  title: Application of Retrieval-Augmented Generation (RAG) Approach for Turkish Open-Field Question-Answering System
+  authors:
+  - given-names: Ali
+    family-names: Pekin
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2025
+  url: https://caiac.cumhuriyet.edu.tr/2025/CAIAC2025_ProceedingsBook.pdf
+  collection-title: 4th International Cumhuriyet Artificial Intelligence Applications Conference
+  start: 99
+  end: 102

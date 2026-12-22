@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Derin öğrenme yöntemleri ve uygulamaları hakkında bir inceleme
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/deep-learning-review/
+preferred-citation:
+  type: article
+  title: Derin öğrenme yöntemleri ve uygulamaları hakkında bir inceleme
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Banu
+    family-names: Diri
+  - given-names: Hasan Hüseyin
+    family-names: Balık
+  year: 2017
+  url: https://dergipark.org.tr/tr/pub/gmbd/article/372661
+  journal: Gazi Mühendislik Bilimleri Dergisi
+  start: 47
+  end: 64
+  volume: '3'
+  issue: '3'

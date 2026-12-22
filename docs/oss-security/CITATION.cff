@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Conducting Comprehensive Security Analyses Of Open Source Software Projects Against Cyber Threats
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/oss-security/
+preferred-citation:
+  type: conference-paper
+  title: Conducting Comprehensive Security Analyses Of Open Source Software Projects Against Cyber Threats
+  authors:
+  - given-names: Mehmet
+    family-names: Narman
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2025
+  url: https://openalex.org/W7240799979
+  collection-title: 13th International Conference on Scientific Research
+  start: 542
+  end: 549

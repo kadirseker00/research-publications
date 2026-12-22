@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: 'Bibliographic record for THE IMPACT OF THE 2008 GLOBAL FINANCIAL CRISIS ON TURKİYE’S FINANCIAL DEVELOPMENT: A MACHINE LEARNING-BASED SCENARIO ANALYSIS'
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/financial-development/
+preferred-citation:
+  type: conference-paper
+  title: 'THE IMPACT OF THE 2008 GLOBAL FINANCIAL CRISIS ON TURKİYE’S FINANCIAL DEVELOPMENT: A MACHINE LEARNING-BASED SCENARIO ANALYSIS'
+  authors:
+  - given-names: Yusuf
+    family-names: Kahreman
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2026
+  url: https://openalex.org/W7240807392
+  collection-title: 18th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences
+  start: 382
+  end: 391

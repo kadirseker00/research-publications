@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for A Systematic Literature Review on Custom NER with Evidence-Based Software Engineering
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/custom-ner/
+preferred-citation:
+  type: article
+  title: A Systematic Literature Review on Custom NER with Evidence-Based Software Engineering
+  authors:
+  - given-names: Hakan
+    family-names: Kekül
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2023
+  url: https://dergipark.org.tr/en/pub/cumfad/article/1395512
+  journal: Sivas Cumhuriyet Üniversitesi Mühendislik Fakültesi Dergisi
+  start: 75
+  end: 81
+  volume: '1'
+  issue: '2'

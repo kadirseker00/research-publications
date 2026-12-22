@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: 'Bibliographic record for Artificial Intelligence: Future Frontiers of Generative AI in Engineering'
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/generative-ai-engineering/
+preferred-citation:
+  type: edited-work
+  title: 'Artificial Intelligence: Future Frontiers of Generative AI in Engineering'
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Ahmet Gürkan
+    family-names: Yüksek
+  year: 2025
+  url: https://doi.org/10.5281/zenodo.17449635
+  editors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Ahmet Gürkan
+    family-names: Yüksek
+  notes: Edited volume. The listed contributors are editors.
+  publisher:
+    name: Livre de Lyon
+  doi: 10.5281/zenodo.17449635

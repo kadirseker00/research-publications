@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Multi Purpose Security Analysis of Software Projects Against Cyber Threats and Development of Security Scoring Algorithms
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/security-scoring/
+preferred-citation:
+  type: conference-paper
+  title: Multi Purpose Security Analysis of Software Projects Against Cyber Threats and Development of Security Scoring Algorithms
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Halil
+    family-names: Arslan
+  - given-names: Emre
+    family-names: Delibaş
+  - given-names: Hakan
+    family-names: Kekül
+  year: 2022
+  url: https://openalex.org/W7240831891
+  collection-title: 2nd International Conference on Cyber Security and Digital Forensics (ICONSEC)
+  notes: Conference abstract
+  start: 4
+  end: 4

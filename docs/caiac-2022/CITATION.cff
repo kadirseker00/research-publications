@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for The Proceedings of the International Cumhuriyet Artificial Intelligence Applications Conference 2022
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/caiac-2022/
+preferred-citation:
+  type: edited-work
+  title: The Proceedings of the International Cumhuriyet Artificial Intelligence Applications Conference 2022
+  authors:
+  - given-names: Serkan
+    family-names: Akkoyun
+  - given-names: Emre
+    family-names: Delibaş
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2022
+  url: https://caiac.cumhuriyet.edu.tr/2022/proceedingsbook2022.pdf
+  editors:
+  - given-names: Serkan
+    family-names: Akkoyun
+  - given-names: Emre
+    family-names: Delibaş
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  notes: Edited volume. The listed contributors are editors.
+  publisher:
+    name: Sivas Cumhuriyet University

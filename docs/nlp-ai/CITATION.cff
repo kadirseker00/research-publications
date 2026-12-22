@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: 'Bibliographic record for Natural Language Processing In The Age Of Artificial Intelligence: Technical Advances, Opportunities And Challenges'
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/nlp-ai/
+preferred-citation:
+  type: generic
+  title: 'Natural Language Processing In The Age Of Artificial Intelligence: Technical Advances, Opportunities And Challenges'
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2025
+  url: https://openalex.org/W7240679381
+  collection-title: 'Artificial Intelligence: Foundations, Applications and Future Directions'
+  notes: Book chapter
+  start: 137
+  end: 150

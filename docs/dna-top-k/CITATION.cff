@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for A novel alignment-free DNA sequence similarity analysis approach based on top-k n-gram match-up
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/dna-top-k/
+preferred-citation:
+  type: article
+  title: A novel alignment-free DNA sequence similarity analysis approach based on top-k n-gram match-up
+  authors:
+  - given-names: Emre
+    family-names: Delibaş
+  - given-names: Ahmet
+    family-names: Arslan
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Banu
+    family-names: Diri
+  year: 2020
+  url: https://doi.org/10.1016/j.jmgm.2020.107693
+  journal: Journal of Molecular Graphics and Modelling
+  start: '107693'
+  doi: 10.1016/j.jmgm.2020.107693
+  volume: '100'

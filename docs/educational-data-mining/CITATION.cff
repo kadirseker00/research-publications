@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Educational Data Mining For Pre Detection Of Qualified Personnel
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/educational-data-mining/
+preferred-citation:
+  type: conference-paper
+  title: Educational Data Mining For Pre Detection Of Qualified Personnel
+  authors:
+  - given-names: Hidayet
+    family-names: Takcı
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2016
+  url: https://openalex.org/W7240685912
+  collection-title: International Conference on Computer Science and Engineering
+  start: 398
+  end: 404

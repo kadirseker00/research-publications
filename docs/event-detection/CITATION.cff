@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Sosyal Ağ Akışlarında Anomali Olaylarının Tespiti için Kelime Frekansı Tabanlı Bir Yöntem
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/event-detection/
+preferred-citation:
+  type: conference-paper
+  title: Sosyal Ağ Akışlarında Anomali Olaylarının Tespiti için Kelime Frekansı Tabanlı Bir Yöntem
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Banu
+    family-names: Diri
+  - given-names: Mehmet Fatih
+    family-names: Amasyalı
+  - given-names: Göksel
+    family-names: Biricik
+  year: 2020
+  url: https://openalex.org/W7219308140
+  collection-title: 2nd International Eurasian Conference on Science, Engineering and Technology
+  start: 540
+  end: 545

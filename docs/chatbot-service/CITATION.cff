@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Yapay Zekâ Tabanlı Sohbet Robotlarında Hizmet Kalitesi, Memnuniyet ve İtibar İlişkisi (The Relationship Between Service Quality, Satisfaction, and Reputation in AI-Based Chatbots)
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/chatbot-service/
+preferred-citation:
+  type: article
+  title: Yapay Zekâ Tabanlı Sohbet Robotlarında Hizmet Kalitesi, Memnuniyet ve İtibar İlişkisi (The Relationship Between Service Quality, Satisfaction, and Reputation in AI-Based Chatbots)
+  authors:
+  - given-names: Gaye
+    family-names: Deniz
+  - given-names: Şule
+    family-names: Ardıç Yetiş
+  - given-names: Neşe
+    family-names: Yılmaz
+  - given-names: Aybüke
+    family-names: Özsoy Eraslan
+  - given-names: İrem
+    family-names: Yıldırım
+  - given-names: İlker
+    family-names: Öztürk
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Murat
+    family-names: Toker
+  year: 2026
+  url: https://doi.org/10.63556/jotags.2026.1863
+  journal: Journal of Tourism & Gastronomy Studies
+  start: 1809
+  end: 1834
+  doi: 10.63556/jotags.2026.1863
+  volume: '14'
+  issue: '2'

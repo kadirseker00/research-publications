@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Fabric defect detection using deep learning
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/fabric-deep-learning/
+preferred-citation:
+  type: conference-paper
+  title: Fabric defect detection using deep learning
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Kadir Aşkın
+    family-names: Peker
+  - given-names: Ahmet Gürkan
+    family-names: Yüksek
+  - given-names: Emre
+    family-names: Delibaş
+  year: 2016
+  url: https://doi.org/10.1109/siu.2016.7496020
+  collection-title: 2016 24th Signal Processing and Communication Application Conference (SIU)
+  start: 1437
+  end: 1440
+  doi: 10.1109/siu.2016.7496020

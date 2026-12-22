@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: 'Bibliographic record for From Language Identification to Topic Modelling: A Fully Integrated Pipeline for Multilingual Aspect‐Based Sentiment Analysis and Component‐Level Insights'
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/multilingual-absa/
+preferred-citation:
+  type: article
+  title: 'From Language Identification to Topic Modelling: A Fully Integrated Pipeline for Multilingual Aspect‐Based Sentiment Analysis and Component‐Level Insights'
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2026
+  url: https://doi.org/10.1111/exsy.70300
+  journal: Expert Systems
+  start: e70300
+  doi: 10.1111/exsy.70300
+  volume: '43'
+  issue: '7'

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for The Proceedings of the International Cumhuriyet Artificial Intelligence Applications Conference 2025
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/caiac-2025/
+preferred-citation:
+  type: edited-work
+  title: The Proceedings of the International Cumhuriyet Artificial Intelligence Applications Conference 2025
+  authors:
+  - given-names: Emre
+    family-names: Delibaş
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Hakan
+    family-names: Kekül
+  year: 2025
+  url: https://caiac.cumhuriyet.edu.tr/2025/CAIAC2025_ProceedingsBook.pdf
+  editors:
+  - given-names: Emre
+    family-names: Delibaş
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Hakan
+    family-names: Kekül
+  notes: Edited volume. The listed contributors are editors.
+  publisher:
+    name: Sivas Cumhuriyet University

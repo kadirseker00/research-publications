@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for Doğal ve Büyük Dil Model Uygulamaları ve Örnekleri
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/language-models/
+preferred-citation:
+  type: generic
+  title: Doğal ve Büyük Dil Model Uygulamaları ve Örnekleri
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2025
+  url: https://openalex.org/W7240866830
+  collection-title: Yapay Zeka ve Büyük Veri Kitap Serisi – 6
+  notes: Book chapter
+  start: 455
+  end: 476

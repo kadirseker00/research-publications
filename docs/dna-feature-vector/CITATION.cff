@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for A New Feature Vector Model For Alignment-free Similarity Analysis of Dna Sequences
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/dna-feature-vector/
+preferred-citation:
+  type: conference-paper
+  title: A New Feature Vector Model For Alignment-free Similarity Analysis of Dna Sequences
+  authors:
+  - given-names: Emre
+    family-names: Delibaş
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2017
+  url: https://openalex.org/W7240812718
+  collection-title: 2nd World Conference on Technology, Innovation and Entrepreneurship
+  notes: Conference abstract
+  start: 46
+  end: 46

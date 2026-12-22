@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for A new cloud service for interpreting taxi trajectories via crowdsensing approach
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/taxi-trajectories/
+preferred-citation:
+  type: conference-paper
+  title: A new cloud service for interpreting taxi trajectories via crowdsensing approach
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: M. Amaç
+    family-names: Güvensan
+  year: 2018
+  url: https://doi.org/10.1109/siu.2018.8404321
+  collection-title: 2018 26th Signal Processing and Communications Applications Conference (SIU)
+  start: 1
+  end: 4
+  doi: 10.1109/siu.2018.8404321

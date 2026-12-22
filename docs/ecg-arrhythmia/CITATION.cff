@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: Bibliographic record for A deep learning approach using transfer learning on ECG images validated with real-world clinical data for arrhythmia detection
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/ecg-arrhythmia/
+preferred-citation:
+  type: article
+  title: A deep learning approach using transfer learning on ECG images validated with real-world clinical data for arrhythmia detection
+  authors:
+  - given-names: Ömer
+    family-names: Yıldız
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2026
+  url: https://doi.org/10.1016/j.bspc.2026.110897
+  journal: Biomedical Signal Processing and Control
+  start: '110897'
+  doi: 10.1016/j.bspc.2026.110897
+  volume: '126'

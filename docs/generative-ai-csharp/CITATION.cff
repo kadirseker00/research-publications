@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: 'Bibliographic record for The Performance and Reliability of Generative AI Models in Software Development: A C# Based Analysis'
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/generative-ai-csharp/
+preferred-citation:
+  type: article
+  title: 'The Performance and Reliability of Generative AI Models in Software Development: A C# Based Analysis'
+  authors:
+  - given-names: Halil
+    family-names: Kaynarpınar
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  year: 2025
+  url: https://doi.org/10.51354/mjen.1784716
+  journal: MANAS Journal of Engineering
+  start: 125
+  end: 142
+  doi: 10.51354/mjen.1784716
+  volume: '13'
+  issue: '2'

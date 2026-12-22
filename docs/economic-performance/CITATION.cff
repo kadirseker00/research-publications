@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the published work in preferred-citation.
+title: 'Bibliographic record for ARTIFICIAL INTELLIGENCE IN MULTI-CRITERIA DECISION MAKING: A NOVEL APPROACH TO ECONOMIC PERFORMANCE EVALUATION'
+authors:
+- given-names: Abdulkadir
+  family-names: Şeker
+  orcid: https://orcid.org/0000-0002-4552-2676
+url: https://kadirseker00.github.io/research-publications/economic-performance/
+preferred-citation:
+  type: conference-paper
+  title: 'ARTIFICIAL INTELLIGENCE IN MULTI-CRITERIA DECISION MAKING: A NOVEL APPROACH TO ECONOMIC PERFORMANCE EVALUATION'
+  authors:
+  - given-names: Abdulkadir
+    family-names: Şeker
+    orcid: https://orcid.org/0000-0002-4552-2676
+  - given-names: Yusuf
+    family-names: Kahreman
+  year: 2024
+  url: https://openalex.org/W7240818293
+  collection-title: 1st International WriteTec Congress of Social Sciences and Health Sciences in the Age of Artificial Intelligence
+  notes: Conference abstract
+  start: 59
+  end: 59
