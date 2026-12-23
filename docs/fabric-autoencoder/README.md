@@ -4,4 +4,4 @@ Abdulkadir Şeker, Ahmet Gürkan Yüksek (2017). *Cumhuriyet Science Journal · 
 
 [Publication](https://doi.org/10.17776/cumuscij.300261) · [Web page](https://kadirseker00.github.io/research-publications/fabric-autoencoder/) · [BibTeX](CITATION.bib) · [Citation File Format](CITATION.cff)
 
-[Project repository](https://github.com/kadirseker00/fabricDefect)
+[Research code](https://github.com/kadirseker00/fabricDefect)

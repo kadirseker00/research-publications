@@ -16,7 +16,9 @@
     "title": "A deep learning approach using transfer learning on ECG images validated with real-world clinical data for arrhythmia detection",
     "publisher": "",
     "number": "110897",
-    "repo": ""
+    "repo": "research-publications/tree/main/docs/ecg-arrhythmia",
+    "repository_url": "https://github.com/kadirseker00/research-publications/blob/main/docs/ecg-arrhythmia/split_demo.py",
+    "resource": "Synthetic split demo"
   },
   {
     "slug": "multilingual-absa",
@@ -173,7 +175,9 @@
     "title": "Application of Retrieval-Augmented Generation (RAG) Approach for Turkish Open-Field Question-Answering System",
     "publisher": "",
     "number": "",
-    "repo": ""
+    "repo": "alipekin/RAG",
+    "repository_url": "https://github.com/alipekin/RAG/tree/main/rag",
+    "resource": "Authors’ code"
   },
   {
     "slug": "oss-security",
@@ -545,7 +549,9 @@
     "title": "Classifying Release Notes Explanations using BERT: An Initial Step to Automatic Versioning in Distributed Software Development",
     "publisher": "",
     "number": "",
-    "repo": ""
+    "repo": "ReleaseBert",
+    "repository_url": "https://github.com/kadirseker00/ReleaseBert",
+    "resource": "Related notebooks"
   },
   {
     "slug": "photonuclear",

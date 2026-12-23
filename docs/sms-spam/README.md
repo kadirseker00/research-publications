@@ -4,4 +4,4 @@ Tuğçe Şenol, Hidayet Takcı, Abdulkadir Şeker (2026). *Journal of Engineerin
 
 [Publication](https://doi.org/10.1016/j.jer.2026.05.020) · [Web page](https://kadirseker00.github.io/research-publications/sms-spam/) · [BibTeX](CITATION.bib) · [Citation File Format](CITATION.cff)
 
-[Project repository](https://github.com/kadirseker00/sms_spam)
+[Research code](https://github.com/kadirseker00/sms_spam)

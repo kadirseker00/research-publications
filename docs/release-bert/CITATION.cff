@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 type: dataset
-message: Please cite the published work in preferred-citation.
-title: 'Bibliographic record for Classifying Release Notes Explanations using BERT: An Initial Step to Automatic Versioning in Distributed Software Development'
+message: Cite the article below when discussing the study. See the upstream project for notebook authorship.
+title: ReleaseBert — bibliography for related notebooks
 authors:
 - given-names: Abdulkadir
   family-names: Şeker
   orcid: https://orcid.org/0000-0002-4552-2676
-url: https://kadirseker00.github.io/research-publications/release-bert/
+url: https://kadirseker00.github.io/ReleaseBert/
 preferred-citation:
   type: article
   title: 'Classifying Release Notes Explanations using BERT: An Initial Step to Automatic Versioning in Distributed Software Development'
@@ -22,3 +22,10 @@ preferred-citation:
   doi: 10.24012/dumf.1345893
   volume: '14'
   issue: '4'
+keywords:
+- bert
+- release-notes
+- software-engineering
+- explainable-ai
+- natural-language-processing
+repository: https://github.com/kadirseker00/ReleaseBert

@@ -4,4 +4,4 @@ Abdulkadir Şeker, Banu Diri, Halil Arslan, Fatih Amasyalı (2020). *Cumhuriyet 
 
 [Publication](https://doi.org/10.17776/csj.728932) · [Web page](https://kadirseker00.github.io/research-publications/gitdatascp/) · [BibTeX](CITATION.bib) · [Citation File Format](CITATION.cff)
 
-[Project repository](https://github.com/kadirseker00/GitDataSCP)
+[Research code](https://github.com/kadirseker00/GitDataSCP)
